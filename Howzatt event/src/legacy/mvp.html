@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⭐ MVP Rankings | HOWZZAT 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .player-badge-svg {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin: 0 auto 15px auto;
+            background: var(--bg-dark);
+            border: 2px solid rgba(255, 255, 255, 0.08);
+            padding: 5px;
+            transition: all 0.3s ease;
+        }
+        .team-card:hover .player-badge-svg {
+            transform: scale(1.1);
+            border-color: var(--primary);
+            box-shadow: 0 0 12px var(--primary-glow);
+        }
+        .team-card.gold .player-badge-svg {
+            border-color: var(--gold);
+        }
+        .team-card.silver .player-badge-svg {
+            border-color: var(--silver);
+        }
+        .team-card.bronze .player-badge-svg {
+            border-color: var(--bronze);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>⭐ MVP Rankings</h1>
+        <p>College Cricket Tournament 2026</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="teams.html">Teams</a></li>
+            <li><a href="fixtures.html">Fixtures</a></li>
+            <li><a href="points.html">Points Table</a></li>
+            <li><a href="batsmen.html">Batsmen</a></li>
+            <li><a href="bowlers.html">Bowlers</a></li>
+            <li><a href="mvp.html" class="active">MVP</a></li>
+            <li><a href="fielders.html">Fielders</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="venue.html">Venue</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h2>🏆 Player Spotlight</h2>
+
+        <!-- Player Spotlight -->
+        <div class="spotlight">
+            <svg viewBox="0 0 100 100" style="width: 120px; height: 120px; border-radius: 50%; margin: 0 auto 20px auto; background: var(--bg-dark); border: 4px solid var(--gold); padding: 5px; box-shadow: 0 0 20px rgba(255, 193, 7, 0.3);">
+                <circle cx="50" cy="50" r="45" fill="rgba(255, 193, 7, 0.15)" stroke="var(--gold)" stroke-width="2"/>
+                <text x="50" y="58" font-size="24" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">🏆 P1</text>
+            </svg>
+            <h3>Player 1</h3>
+            <p class="subtitle">Most Valuable Player (MVP) Leader</p>
+            <div class="spotlight-grid">
+                <div class="spotlight-stat">
+                    <span class="spotlight-stat-val">420</span>
+                    <span class="spotlight-stat-lbl">MVP Points</span>
+                </div>
+                <div class="spotlight-stat">
+                    <span class="spotlight-stat-val">312</span>
+                    <span class="spotlight-stat-lbl">Runs</span>
+                </div>
+                <div class="spotlight-stat">
+                    <span class="spotlight-stat-val">16</span>
+                    <span class="spotlight-stat-lbl">Wickets</span>
+                </div>
+                <div class="spotlight-stat">
+                    <span class="spotlight-stat-val">8</span>
+                    <span class="spotlight-stat-lbl">Catches</span>
+                </div>
+            </div>
+        </div>
+
+        <h2>Tournament MVP Leaderboard</h2>
+
+        <div class="team-grid">
+
+            <div class="team-card gold">
+                <svg viewBox="0 0 100 100" class="player-badge-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(255, 193, 7, 0.15)" stroke="var(--gold)" stroke-width="2"/>
+                    <text x="50" y="58" font-size="24" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">P1</text>
+                </svg>
+                <h3>🥇 Player 1</h3>
+                <p><strong>Team:</strong> Team 1</p>
+                <p><strong>MVP Points:</strong> 420</p>
+                <p>Runs: 312 | Wkts: 16 | Catches: 8</p>
+            </div>
+
+            <div class="team-card silver">
+                <svg viewBox="0 0 100 100" class="player-badge-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(176, 190, 197, 0.15)" stroke="var(--silver)" stroke-width="2"/>
+                    <text x="50" y="58" font-size="24" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">P2</text>
+                </svg>
+                <h3>🥈 Player 2</h3>
+                <p><strong>Team:</strong> Team 2</p>
+                <p><strong>MVP Points:</strong> 390</p>
+                <p>Runs: 286 | Wkts: 15 | Catches: 6</p>
+            </div>
+
+            <div class="team-card bronze">
+                <svg viewBox="0 0 100 100" class="player-badge-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(161, 136, 127, 0.15)" stroke="var(--bronze)" stroke-width="2"/>
+                    <text x="50" y="58" font-size="24" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">P3</text>
+                </svg>
+                <h3>🥉 Player 3</h3>
+                <p><strong>Team:</strong> Team 3</p>
+                <p><strong>MVP Points:</strong> 365</p>
+                <p>Runs: 271 | Wkts: 14 | Catches: 7</p>
+            </div>
+
+            <div class="team-card">
+                <svg viewBox="0 0 100 100" class="player-badge-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                    <text x="50" y="58" font-size="24" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">P4</text>
+                </svg>
+                <h3>4. Player 4</h3>
+                <p><strong>Team:</strong> Team 4</p>
+                <p><strong>MVP Points:</strong> 340</p>
+                <p>Runs: 250 | Wkts: 13 | Catches: 5</p>
+            </div>
+
+            <div class="team-card">
+                <svg viewBox="0 0 100 100" class="player-badge-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                    <text x="50" y="58" font-size="24" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">P5</text>
+                </svg>
+                <h3>5. Player 5</h3>
+                <p><strong>Team:</strong> Team 5</p>
+                <p><strong>MVP Points:</strong> 325</p>
+                <p>Runs: 236 | Wkts: 12 | Catches: 6</p>
+            </div>
+
+            <div class="team-card">
+                <svg viewBox="0 0 100 100" class="player-badge-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                    <text x="50" y="58" font-size="24" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">P6</text>
+                </svg>
+                <h3>6. Player 6</h3>
+                <p><strong>Team:</strong> Team 6</p>
+                <p><strong>MVP Points:</strong> 300</p>
+                <p>Runs: 219 | Wkts: 11 | Catches: 5</p>
+            </div>
+
+            <div class="team-card">
+                <svg viewBox="0 0 100 100" class="player-badge-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                    <text x="50" y="58" font-size="24" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">P7</text>
+                </svg>
+                <h3>7. Player 7</h3>
+                <p><strong>Team:</strong> Team 7</p>
+                <p><strong>MVP Points:</strong> 285</p>
+                <p>Runs: 205 | Wkts: 10 | Catches: 4</p>
+            </div>
+
+            <div class="team-card">
+                <svg viewBox="0 0 100 100" class="player-badge-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                    <text x="50" y="58" font-size="24" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">P8</text>
+                </svg>
+                <h3>8. Player 8</h3>
+                <p><strong>Team:</strong> Team 8</p>
+                <p><strong>MVP Points:</strong> 270</p>
+                <p>Runs: 194 | Wkts: 9 | Catches: 5</p>
+            </div>
+
+            <div class="team-card">
+                <svg viewBox="0 0 100 100" class="player-badge-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                    <text x="50" y="58" font-size="24" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">P9</text>
+                </svg>
+                <h3>9. Player 9</h3>
+                <p><strong>Team:</strong> Team 9</p>
+                <p><strong>MVP Points:</strong> 255</p>
+                <p>Runs: 181 | Wkts: 8 | Catches: 4</p>
+            </div>
+
+            <div class="team-card">
+                <svg viewBox="0 0 100 100" class="player-badge-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(255, 255, 255, 0.05)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+                    <text x="50" y="58" font-size="24" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">P10</text>
+                </svg>
+                <h3>10. Player 10</h3>
+                <p><strong>Team:</strong> Team 10</p>
+                <p><strong>MVP Points:</strong> 240</p>
+                <p>Runs: 173 | Wkts: 8 | Catches: 3</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2026 College Cricket Tournament
+    </footer>
+
+</body>
+</html>

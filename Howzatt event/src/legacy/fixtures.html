@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏏 Match Fixtures | HOWZZAT 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏏 Match Fixtures</h1>
+        <p>College Cricket Tournament 2026</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="teams.html">Teams</a></li>
+            <li><a href="fixtures.html" class="active">Fixtures</a></li>
+            <li><a href="points.html">Points Table</a></li>
+            <li><a href="batsmen.html">Batsmen</a></li>
+            <li><a href="bowlers.html">Bowlers</a></li>
+            <li><a href="mvp.html">MVP</a></li>
+            <li><a href="fielders.html">Fielders</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="venue.html">Venue</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h2>Tournament Fixtures</h2>
+
+        <!-- Interactive Filter Bar -->
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterMatches('all')">All Matches</button>
+            <button class="filter-btn" onclick="filterMatches('league')">League Stage</button>
+            <button class="filter-btn" onclick="filterMatches('playoff')">Playoffs / Knockouts</button>
+        </div>
+
+        <div class="fixture-grid">
+
+            <!-- Match 1 -->
+            <div class="fixture" data-stage="league">
+                <div class="fixture-badge-container">
+                    <span class="badge badge-completed">Completed</span>
+                </div>
+                <h3>Match 1 • Group A</h3>
+                <div class="vs-row">
+                    <div class="team-name">Team 1</div>
+                    <div class="vs-badge">VS</div>
+                    <div class="team-name">Team 2</div>
+                </div>
+                <p class="fixture-info">📅 12 July 2026</p>
+                <p class="fixture-info">🕙 10:00 AM</p>
+                <p class="fixture-info">📍 College Ground</p>
+                <p class="fixture-info" style="color: var(--primary); font-weight: 700; margin-top: 10px;">Team 1 won by 5 wickets</p>
+            </div>
+
+            <!-- Match 2 -->
+            <div class="fixture" data-stage="league">
+                <div class="fixture-badge-container">
+                    <span class="badge badge-completed">Completed</span>
+                </div>
+                <h3>Match 2 • Group A</h3>
+                <div class="vs-row">
+                    <div class="team-name">Team 3</div>
+                    <div class="vs-badge">VS</div>
+                    <div class="team-name">Team 4</div>
+                </div>
+                <p class="fixture-info">📅 12 July 2026</p>
+                <p class="fixture-info">🕐 1:00 PM</p>
+                <p class="fixture-info">📍 College Ground</p>
+                <p class="fixture-info" style="color: var(--primary); font-weight: 700; margin-top: 10px;">Team 3 won by 18 runs</p>
+            </div>
+
+            <!-- Match 3 -->
+            <div class="fixture" data-stage="league">
+                <div class="fixture-badge-container">
+                    <span class="badge badge-live">Live</span>
+                </div>
+                <h3>Match 3 • Group B</h3>
+                <div class="vs-row">
+                    <div class="team-name">Team 5</div>
+                    <div class="vs-badge">VS</div>
+                    <div class="team-name">Team 6</div>
+                </div>
+                <p class="fixture-info">📅 13 July 2026</p>
+                <p class="fixture-info">🕙 10:00 AM</p>
+                <p class="fixture-info">📍 College Ground</p>
+                <p class="fixture-info" style="color: var(--accent); font-weight: 700; margin-top: 10px;">Live in progress...</p>
+            </div>
+
+            <!-- Match 4 -->
+            <div class="fixture" data-stage="league">
+                <div class="fixture-badge-container">
+                    <span class="badge badge-upcoming">Upcoming</span>
+                </div>
+                <h3>Match 4 • Group B</h3>
+                <div class="vs-row">
+                    <div class="team-name">Team 7</div>
+                    <div class="vs-badge">VS</div>
+                    <div class="team-name">Team 8</div>
+                </div>
+                <p class="fixture-info">📅 13 July 2026</p>
+                <p class="fixture-info">🕐 1:00 PM</p>
+                <p class="fixture-info">📍 College Ground</p>
+            </div>
+
+            <!-- Match 5 -->
+            <div class="fixture" data-stage="league">
+                <div class="fixture-badge-container">
+                    <span class="badge badge-upcoming">Upcoming</span>
+                </div>
+                <h3>Match 5 • Group C</h3>
+                <div class="vs-row">
+                    <div class="team-name">Team 9</div>
+                    <div class="vs-badge">VS</div>
+                    <div class="team-name">Team 10</div>
+                </div>
+                <p class="fixture-info">📅 14 July 2026</p>
+                <p class="fixture-info">🕙 10:00 AM</p>
+                <p class="fixture-info">📍 College Ground</p>
+            </div>
+
+            <!-- Match 6 -->
+            <div class="fixture" data-stage="league">
+                <div class="fixture-badge-container">
+                    <span class="badge badge-upcoming">Upcoming</span>
+                </div>
+                <h3>Match 6 • Group C</h3>
+                <div class="vs-row">
+                    <div class="team-name">Team 11</div>
+                    <div class="vs-badge">VS</div>
+                    <div class="team-name">Team 12</div>
+                </div>
+                <p class="fixture-info">📅 14 July 2026</p>
+                <p class="fixture-info">🕐 1:00 PM</p>
+                <p class="fixture-info">📍 College Ground</p>
+            </div>
+
+            <!-- Match 7 -->
+            <div class="fixture" data-stage="league">
+                <div class="fixture-badge-container">
+                    <span class="badge badge-upcoming">Upcoming</span>
+                </div>
+                <h3>Match 7 • Group D</h3>
+                <div class="vs-row">
+                    <div class="team-name">Team 13</div>
+                    <div class="vs-badge">VS</div>
+                    <div class="team-name">Team 14</div>
+                </div>
+                <p class="fixture-info">📅 15 July 2026</p>
+                <p class="fixture-info">🕙 10:00 AM</p>
+                <p class="fixture-info">📍 College Ground</p>
+            </div>
+
+            <!-- Match 8 -->
+            <div class="fixture" data-stage="league">
+                <div class="fixture-badge-container">
+                    <span class="badge badge-upcoming">Upcoming</span>
+                </div>
+                <h3>Match 8 • Group D</h3>
+                <div class="vs-row">
+                    <div class="team-name">Team 15</div>
+                    <div class="vs-badge">VS</div>
+                    <div class="team-name">Team 16</div>
+                </div>
+                <p class="fixture-info">📅 15 July 2026</p>
+                <p class="fixture-info">🕐 1:00 PM</p>
+                <p class="fixture-info">📍 College Ground</p>
+            </div>
+
+            <!-- Quarter Final 1 -->
+            <div class="fixture" data-stage="playoff">
+                <div class="fixture-badge-container">
+                    <span class="badge badge-upcoming">Knockout</span>
+                </div>
+                <h3>Quarter Final 1</h3>
+                <div class="vs-row">
+                    <div class="team-name">TBD</div>
+                    <div class="vs-badge">VS</div>
+                    <div class="team-name">TBD</div>
+                </div>
+                <p class="fixture-info">📅 20 July 2026</p>
+                <p class="fixture-info">🕙 10:00 AM</p>
+                <p class="fixture-info">📍 College Ground</p>
+            </div>
+
+            <!-- Quarter Final 2 -->
+            <div class="fixture" data-stage="playoff">
+                <div class="fixture-badge-container">
+                    <span class="badge badge-upcoming">Knockout</span>
+                </div>
+                <h3>Quarter Final 2</h3>
+                <div class="vs-row">
+                    <div class="team-name">TBD</div>
+                    <div class="vs-badge">VS</div>
+                    <div class="team-name">TBD</div>
+                </div>
+                <p class="fixture-info">📅 20 July 2026</p>
+                <p class="fixture-info">🕐 1:00 PM</p>
+                <p class="fixture-info">📍 College Ground</p>
+            </div>
+
+            <!-- Semi Final -->
+            <div class="fixture" data-stage="playoff">
+                <div class="fixture-badge-container">
+                    <span class="badge badge-upcoming">Knockout</span>
+                </div>
+                <h3>Semi Final</h3>
+                <div class="vs-row">
+                    <div class="team-name">TBD</div>
+                    <div class="vs-badge">VS</div>
+                    <div class="team-name">TBD</div>
+                </div>
+                <p class="fixture-info">📅 22 July 2026</p>
+                <p class="fixture-info">🕙 11:00 AM</p>
+                <p class="fixture-info">📍 College Ground</p>
+            </div>
+
+            <!-- Grand Final -->
+            <div class="fixture" data-stage="playoff" style="border-color: var(--gold);">
+                <div class="fixture-badge-container">
+                    <span class="badge badge-upcoming" style="background: rgba(255,193,7,0.15); color: var(--gold); border-color: rgba(255,193,7,0.3);">Grand Final</span>
+                </div>
+                <h3>🏆 Grand Final</h3>
+                <div class="vs-row">
+                    <div class="team-name" style="color: var(--gold);">TBD</div>
+                    <div class="vs-badge" style="border-color: var(--gold); color: var(--gold);">VS</div>
+                    <div class="team-name" style="color: var(--gold);">TBD</div>
+                </div>
+                <p class="fixture-info">📅 25 July 2026</p>
+                <p class="fixture-info">🕙 11:00 AM</p>
+                <p class="fixture-info">📍 Main Cricket Ground</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        © 2026 College Cricket Tournament
+    </footer>
+
+    <script>
+        function filterMatches(stage) {
+            // Update active state of buttons
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            // Filter match cards
+            const cards = document.querySelectorAll('.fixture');
+            cards.forEach(card => {
+                if (stage === 'all') {
+                    card.style.display = 'block';
+                } else if (card.getAttribute('data-stage') === stage) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

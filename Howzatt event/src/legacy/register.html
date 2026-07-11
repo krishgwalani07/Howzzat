@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📝 Team Registration | HOWZZAT 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📝 Team Registration</h1>
+        <p>College Cricket Tournament 2026</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="teams.html">Teams</a></li>
+            <li><a href="fixtures.html">Fixtures</a></li>
+            <li><a href="points.html">Points Table</a></li>
+            <li><a href="batsmen.html">Batsmen</a></li>
+            <li><a href="bowlers.html">Bowlers</a></li>
+            <li><a href="mvp.html">MVP</a></li>
+            <li><a href="fielders.html">Fielders</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="venue.html">Venue</a></li>
+            <li><a href="register.html" class="active">Register</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h2>Register Your Department Team</h2>
+        
+        <div class="form-container">
+            <form id="registrationForm" onsubmit="handleRegistration(event)">
+                
+                <!-- Team Name -->
+                <div class="form-group">
+                    <label for="teamName">Team Name</label>
+                    <input type="text" id="teamName" class="form-control" placeholder="e.g., IT Chargers">
+                    <span class="form-error" id="error-teamName">Please enter a team name.</span>
+                </div>
+
+                <!-- Department Select -->
+                <div class="form-group">
+                    <label for="department">Department</label>
+                    <select id="department" class="form-control">
+                        <option value="">Select Department</option>
+                        <option value="IT">Information Technology (IT)</option>
+                        <option value="Computer">Computer Engineering</option>
+                        <option value="AIDS">Artificial Intelligence & Data Science (AI-DS)</option>
+                        <option value="EXTC">Electronics & Telecommunication (EXTC)</option>
+                        <option value="Chemical">Chemical Engineering</option>
+                    </select>
+                    <span class="form-error" id="error-department">Please select your department.</span>
+                </div>
+
+                <!-- Captain Name -->
+                <div class="form-group">
+                    <label for="captainName">Captain's Full Name</label>
+                    <input type="text" id="captainName" class="form-control" placeholder="e.g., Aakash Sharma">
+                    <span class="form-error" id="error-captainName">Please enter captain's name.</span>
+                </div>
+
+                <!-- Contact Number -->
+                <div class="form-group">
+                    <label for="contactNumber">Contact Number (WhatsApp)</label>
+                    <input type="tel" id="contactNumber" class="form-control" placeholder="e.g., +91 XXXXX XXXXX">
+                    <span class="form-error" id="error-contactNumber">Please enter a valid 10-digit mobile number.</span>
+                </div>
+
+                <!-- Email Address -->
+                <div class="form-group">
+                    <label for="emailAddress">Email Address</label>
+                    <input type="email" id="emailAddress" class="form-control" placeholder="e.g., captain@college.edu">
+                    <span class="form-error" id="error-emailAddress">Please enter a valid email address.</span>
+                </div>
+
+                <!-- Player Roster -->
+                <div class="form-group">
+                    <label for="roster">Squad Roster (Enter 11 to 15 players, one per line)</label>
+                    <textarea id="roster" class="form-control" placeholder="1. Captain Name&#10;2. Player 2&#10;3. Player 3&#10;..."></textarea>
+                    <span class="form-error" id="error-roster">Please enter a squad list with at least 11 players.</span>
+                </div>
+
+                <div style="text-align: center; margin-top: 30px;">
+                    <button type="submit" class="btn">Submit Team Registration</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Success Modal Overlay -->
+    <div id="successOverlay" class="success-overlay">
+        <div class="success-card">
+            <div class="success-icon">✓</div>
+            <h3>Registration Submitted!</h3>
+            <p id="successMessage">Your team has been successfully registered. The sports coordinator will contact you shortly to confirm pool assignments.</p>
+            <button class="btn" onclick="closeSuccessModal()">Back to Home</button>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 College Cricket Tournament
+    </footer>
+
+    <script>
+        function handleRegistration(event) {
+            event.preventDefault();
+            
+            // Reset errors
+            const errors = document.querySelectorAll('.form-error');
+            errors.forEach(err => err.style.display = 'none');
+            
+            let isValid = true;
+            
+            const teamName = document.getElementById('teamName').value.trim();
+            const department = document.getElementById('department').value;
+            const captainName = document.getElementById('captainName').value.trim();
+            const contactNumber = document.getElementById('contactNumber').value.trim();
+            const emailAddress = document.getElementById('emailAddress').value.trim();
+            const roster = document.getElementById('roster').value.trim();
+            
+            // Validations
+            if (!teamName) {
+                document.getElementById('error-teamName').style.display = 'block';
+                isValid = false;
+            }
+            if (!department) {
+                document.getElementById('error-department').style.display = 'block';
+                isValid = false;
+            }
+            if (!captainName) {
+                document.getElementById('error-captainName').style.display = 'block';
+                isValid = false;
+            }
+            
+            // Contact Number validation (simple digits check)
+            const phoneRegex = /^[0-9+() -]{10,15}$/;
+            if (!contactNumber || !phoneRegex.test(contactNumber)) {
+                document.getElementById('error-contactNumber').style.display = 'block';
+                isValid = false;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailAddress || !emailRegex.test(emailAddress)) {
+                document.getElementById('error-emailAddress').style.display = 'block';
+                isValid = false;
+            }
+            
+            // Roster list check (at least 11 entries)
+            const players = roster.split('\n').filter(p => p.trim() !== '');
+            if (players.length < 11) {
+                document.getElementById('error-roster').innerText = `Roster must contain at least 11 players. Current: ${players.length} player(s).`;
+                document.getElementById('error-roster').style.display = 'block';
+                isValid = false;
+            }
+            
+            if (isValid) {
+                // Get existing registered teams
+                let registeredTeams = JSON.parse(localStorage.getItem('registeredTeams')) || [];
+                
+                // Construct team object
+                const newTeam = {
+                    teamName: teamName,
+                    department: department,
+                    captainName: captainName,
+                    contactNumber: contactNumber,
+                    emailAddress: emailAddress,
+                    roster: players
+                };
+                
+                registeredTeams.push(newTeam);
+                localStorage.setItem('registeredTeams', JSON.stringify(registeredTeams));
+
+                // Display success modal
+                const successOverlay = document.getElementById('successOverlay');
+                document.getElementById('successMessage').innerText = `Your team "${teamName}" representing ${department} Department has been successfully registered.`;
+                successOverlay.classList.add('active');
+            }
+        }
+        
+        function closeSuccessModal() {
+            document.getElementById('successOverlay').classList.remove('active');
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>

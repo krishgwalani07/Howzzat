@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>👥 Participating Teams | HOWZZAT 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .team-logo-svg {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            border: 3px solid rgba(255,255,255,0.05);
+            background: var(--bg-dark);
+            padding: 5px;
+            transition: transform 0.3s ease;
+        }
+        .team-card {
+            cursor: pointer;
+        }
+        .team-card:hover .team-logo-svg {
+            transform: scale(1.08);
+            border-color: var(--secondary);
+            box-shadow: 0 0 15px rgba(0, 176, 255, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🏏 Participating Teams</h1>
+        <p>College Cricket Tournament 2026</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="teams.html" class="active">Teams</a></li>
+            <li><a href="fixtures.html">Fixtures</a></li>
+            <li><a href="points.html">Points Table</a></li>
+            <li><a href="batsmen.html">Batsmen</a></li>
+            <li><a href="bowlers.html">Bowlers</a></li>
+            <li><a href="mvp.html">MVP</a></li>
+            <li><a href="fielders.html">Fielders</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="venue.html">Venue</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h2>All Participating Teams</h2>
+
+        <!-- Department Filter Bar -->
+        <div class="filter-bar">
+            <button class="filter-btn active" onclick="filterTeams('all')">All Departments</button>
+            <button class="filter-btn" onclick="filterTeams('it')">IT</button>
+            <button class="filter-btn" onclick="filterTeams('computer')">Computer</button>
+            <button class="filter-btn" onclick="filterTeams('aids')">AIDS</button>
+            <button class="filter-btn" onclick="filterTeams('extc')">EXTC</button>
+            <button class="filter-btn" onclick="filterTeams('chemical')">Chemical</button>
+        </div>
+
+        <div class="team-grid">
+
+            <!-- Team 1 -->
+            <div class="team-card" data-dept="it">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(0, 230, 118, 0.08)" stroke="var(--primary)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">IT-1</text>
+                </svg>
+                <h3>IT Chargers</h3>
+                <p><strong>Captain:</strong> Aakash Sharma</p>
+                <p>Department: IT</p>
+            </div>
+
+            <!-- Team 2 -->
+            <div class="team-card" data-dept="computer">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(0, 176, 255, 0.08)" stroke="var(--secondary)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">CO-1</text>
+                </svg>
+                <h3>Comp Gladiators</h3>
+                <p><strong>Captain:</strong> Rohan Mehta</p>
+                <p>Department: Computer</p>
+            </div>
+
+            <!-- Team 3 -->
+            <div class="team-card" data-dept="extc">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(255, 61, 0, 0.08)" stroke="var(--accent)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">EX-1</text>
+                </svg>
+                <h3>EXTC Warriors</h3>
+                <p><strong>Captain:</strong> Shreyas Iyer</p>
+                <p>Department: EXTC</p>
+            </div>
+
+            <!-- Team 4 -->
+            <div class="team-card" data-dept="chemical">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(255, 193, 7, 0.08)" stroke="var(--gold)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">CH-1</text>
+                </svg>
+                <h3>Chemical Catalysts</h3>
+                <p><strong>Captain:</strong> Vikram Malhotra</p>
+                <p>Department: Chemical</p>
+            </div>
+
+            <!-- Team 5 -->
+            <div class="team-card" data-dept="aids">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(0, 176, 255, 0.08)" stroke="var(--secondary)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">AD-1</text>
+                </svg>
+                <h3>AI-DS Spartans</h3>
+                <p><strong>Captain:</strong> Naman Verma</p>
+                <p>Department: AIDS</p>
+            </div>
+
+            <!-- Team 6 -->
+            <div class="team-card" data-dept="it">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(0, 230, 118, 0.08)" stroke="var(--primary)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">IT-2</text>
+                </svg>
+                <h3>IT Blasters</h3>
+                <p><strong>Captain:</strong> Yash Wardhan</p>
+                <p>Department: IT</p>
+            </div>
+
+            <!-- Team 7 -->
+            <div class="team-card" data-dept="computer">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(0, 176, 255, 0.08)" stroke="var(--secondary)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">CO-2</text>
+                </svg>
+                <h3>Comp Hackers</h3>
+                <p><strong>Captain:</strong> Devansh Shah</p>
+                <p>Department: Computer</p>
+            </div>
+
+            <!-- Team 8 -->
+            <div class="team-card" data-dept="extc">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(255, 61, 0, 0.08)" stroke="var(--accent)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">EX-2</text>
+                </svg>
+                <h3>EXTC Panthers</h3>
+                <p><strong>Captain:</strong> Varun Joshi</p>
+                <p>Department: EXTC</p>
+            </div>
+
+            <!-- Team 9 -->
+            <div class="team-card" data-dept="chemical">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(255, 193, 7, 0.08)" stroke="var(--gold)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">CH-2</text>
+                </svg>
+                <h3>Chemical Bonds</h3>
+                <p><strong>Captain:</strong> Amit Patel</p>
+                <p>Department: Chemical</p>
+            </div>
+
+            <!-- Team 10 -->
+            <div class="team-card" data-dept="aids">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(0, 176, 255, 0.08)" stroke="var(--secondary)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">AD-2</text>
+                </svg>
+                <h3>AI-DS Wizards</h3>
+                <p><strong>Captain:</strong> Pranav Rao</p>
+                <p>Department: AIDS</p>
+            </div>
+
+            <!-- Team 11 -->
+            <div class="team-card" data-dept="it">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(0, 230, 118, 0.08)" stroke="var(--primary)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">IT-3</text>
+                </svg>
+                <h3>IT Ninjas</h3>
+                <p><strong>Captain:</strong> Sameer Sen</p>
+                <p>Department: IT</p>
+            </div>
+
+            <!-- Team 12 -->
+            <div class="team-card" data-dept="computer">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(0, 176, 255, 0.08)" stroke="var(--secondary)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">CO-3</text>
+                </svg>
+                <h3>Comp Wizards</h3>
+                <p><strong>Captain:</strong> Dev Shah</p>
+                <p>Department: Computer</p>
+            </div>
+
+            <!-- Team 13 -->
+            <div class="team-card" data-dept="extc">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(255, 61, 0, 0.08)" stroke="var(--accent)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">EX-3</text>
+                </svg>
+                <h3>EXTC Avengers</h3>
+                <p><strong>Captain:</strong> Sidharth Sen</p>
+                <p>Department: EXTC</p>
+            </div>
+
+            <!-- Team 14 -->
+            <div class="team-card" data-dept="chemical">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(255, 193, 7, 0.08)" stroke="var(--gold)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">CH-3</text>
+                </svg>
+                <h3>Chemical Alchemists</h3>
+                <p><strong>Captain:</strong> Rahul Deshmukh</p>
+                <p>Department: Chemical</p>
+            </div>
+
+            <!-- Team 15 -->
+            <div class="team-card" data-dept="aids">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(0, 176, 255, 0.08)" stroke="var(--secondary)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">AD-3</text>
+                </svg>
+                <h3>AI-DS Cybernets</h3>
+                <p><strong>Captain:</strong> Arjun Nair</p>
+                <p>Department: AIDS</p>
+            </div>
+
+            <!-- Team 16 -->
+            <div class="team-card" data-dept="it">
+                <svg viewBox="0 0 100 100" class="team-logo-svg">
+                    <circle cx="50" cy="50" r="45" fill="rgba(0, 230, 118, 0.08)" stroke="var(--primary)" stroke-width="3"/>
+                    <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">IT-4</text>
+                </svg>
+                <h3>IT Strikers</h3>
+                <p><strong>Captain:</strong> Kabir Das</p>
+                <p>Department: IT</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Squad Drawer Overlay -->
+    <div id="squadDrawer" class="lightbox" onclick="closeSquadDrawer()">
+        <div class="lightbox-content" onclick="event.stopPropagation()" style="background: var(--bg-surface); border: var(--glass-border); border-radius: 20px; width: 450px; max-width: 90%; padding: 35px; box-shadow: var(--shadow-premium);">
+            <button class="close-btn" onclick="closeSquadDrawer()">&times;</button>
+            <h3 id="drawerTeamName" style="font-family: var(--font-heading); font-size: 1.8rem; color: var(--primary); margin-bottom: 5px;">Team Name</h3>
+            <p id="drawerCaptain" style="color: var(--text-light); font-weight: 600; margin-bottom: 25px;">Captain: Captain Name</p>
+            <h4 style="font-family: var(--font-heading); color: var(--text-muted); font-size: 0.9rem; border-bottom: 1px solid rgba(255,255,255,0.06); padding-bottom: 8px; margin-bottom: 15px; text-transform: uppercase; letter-spacing: 1px;">SQUAD ROSTER</h4>
+            <ol id="drawerRosterList" style="list-style: decimal inside; line-height: 2.2; color: var(--text-light); font-weight: 500; font-size: 0.95rem; max-height: 300px; overflow-y: auto; padding-right: 10px;">
+                <!-- Dynamically loaded player list -->
+            </ol>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 College Cricket Tournament
+    </footer>
+
+    <script>
+        function filterTeams(dept) {
+            // Update active state of buttons
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            // Filter team cards
+            const cards = document.querySelectorAll('.team-card');
+            cards.forEach(card => {
+                if (dept === 'all') {
+                    card.style.display = 'block';
+                } else if (card.getAttribute('data-dept') === dept) {
+                    card.style.display = 'block';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Load dynamically registered teams from localStorage
+        function loadRegisteredTeams() {
+            const grid = document.querySelector('.team-grid');
+            const registeredTeams = JSON.parse(localStorage.getItem('registeredTeams')) || [];
+            
+            registeredTeams.forEach((team, index) => {
+                const card = document.createElement('div');
+                card.className = 'team-card';
+                card.setAttribute('data-dept', team.department.toLowerCase());
+                
+                const initials = team.department.substring(0,2).toUpperCase();
+                
+                card.innerHTML = `
+                    <svg viewBox="0 0 100 100" class="team-logo-svg">
+                        <circle cx="50" cy="50" r="45" fill="rgba(0, 230, 118, 0.08)" stroke="var(--primary)" stroke-width="3"/>
+                        <text x="50" y="57" font-size="22" font-family="Outfit" text-anchor="middle" fill="white" font-weight="bold">${initials}-${index+17}</text>
+                    </svg>
+                    <h3>${team.teamName}</h3>
+                    <p><strong>Captain:</strong> ${team.captainName}</p>
+                    <p>Department: ${team.department}</p>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // Generate mock players for default teams
+        function getSquadForTeam(teamName, captainName) {
+            return [
+                `${captainName} (C) 🏏`,
+                "Rahul Sen (VC) 🎯",
+                "Aarav Patel 🏏",
+                "Ishaan Verma 🎯",
+                "Vivaan Shah 🧤",
+                "Aditya Nair 🏏",
+                "Arjun Mehta 🏏",
+                "Sai Reddy 🎯",
+                "Reyansh Deshmukh 🎯",
+                "Vihaan Joshi 🏏",
+                "Dhruv Malhotra 🎯"
+            ];
+        }
+
+        // Setup click handlers for squad drawer
+        function setupCardClickHandlers() {
+            const grid = document.querySelector('.team-grid');
+            grid.addEventListener('click', (event) => {
+                // Find closest team-card element that was clicked
+                const card = event.target.closest('.team-card');
+                if (!card) return;
+
+                const teamName = card.querySelector('h3').innerText;
+                // Parse captain name from "<p><strong>Captain:</strong> Name</p>"
+                const captainParagraph = card.querySelector('p');
+                const captain = captainParagraph.textContent.replace('Captain:', '').trim();
+                
+                // Get roster list
+                let registeredTeams = JSON.parse(localStorage.getItem('registeredTeams')) || [];
+                let matchedTeam = registeredTeams.find(t => t.teamName.toLowerCase() === teamName.toLowerCase());
+                
+                let roster = [];
+                if (matchedTeam) {
+                    roster = matchedTeam.roster;
+                } else {
+                    roster = getSquadForTeam(teamName, captain);
+                }
+
+                // Show in drawer
+                showSquadDrawer(teamName, captain, roster);
+            });
+        }
+
+        function showSquadDrawer(teamName, captainName, roster) {
+            const drawer = document.getElementById('squadDrawer');
+            document.getElementById('drawerTeamName').innerText = teamName;
+            document.getElementById('drawerCaptain').innerText = `Captain: ${captainName}`;
+            
+            const listContainer = document.getElementById('drawerRosterList');
+            listContainer.innerHTML = '';
+            
+            roster.forEach(player => {
+                const li = document.createElement('li');
+                li.innerText = player;
+                listContainer.appendChild(li);
+            });
+
+            drawer.classList.add('active');
+        }
+
+        function closeSquadDrawer() {
+            document.getElementById('squadDrawer').classList.remove('active');
+        }
+
+        // Initialize on DOM load
+        document.addEventListener('DOMContentLoaded', () => {
+            loadRegisteredTeams();
+            setupCardClickHandlers();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📸 Tournament Gallery | HOWZZAT 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>📸 Tournament Gallery</h1>
+        <p>College Cricket Tournament 2026</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="teams.html">Teams</a></li>
+            <li><a href="fixtures.html">Fixtures</a></li>
+            <li><a href="points.html">Points Table</a></li>
+            <li><a href="batsmen.html">Batsmen</a></li>
+            <li><a href="bowlers.html">Bowlers</a></li>
+            <li><a href="mvp.html">MVP</a></li>
+            <li><a href="fielders.html">Fielders</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="venue.html">Venue</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h2>📷 Tournament Moments</h2>
+
+        <div class="gallery">
+
+            <!-- Card 1 -->
+            <div class="gallery-card" onclick="openLightbox('Opening Ceremony', 'ceremony')">
+                <div class="gallery-media">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                    </svg>
+                </div>
+                <div class="gallery-info">Opening Ceremony</div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="gallery-card" onclick="openLightbox('Team Photo', 'team')">
+                <div class="gallery-media">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                </div>
+                <div class="gallery-info">Team Photo</div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="gallery-card" onclick="openLightbox('Toss Ceremony', 'toss')">
+                <div class="gallery-media">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="10"/><path d="M12 6v6m0 0v6m0-6h6m-6 0H6"/>
+                    </svg>
+                </div>
+                <div class="gallery-info">Toss Ceremony</div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="gallery-card" onclick="openLightbox('Match Action', 'action')">
+                <div class="gallery-media">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8M12 17v4"/>
+                    </svg>
+                </div>
+                <div class="gallery-info">Match Action</div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="gallery-card" onclick="openLightbox('Spectators & Fans', 'fans')">
+                <div class="gallery-media">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/>
+                    </svg>
+                </div>
+                <div class="gallery-info">Spectators</div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="gallery-card" onclick="openLightbox('Six of the Match', 'boundary')">
+                <div class="gallery-media">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="8"/><path d="M12 2v20M2 12h20"/>
+                    </svg>
+                </div>
+                <div class="gallery-info">Six of the Match</div>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="gallery-card" onclick="openLightbox('Best Catch of the Day', 'catch')">
+                <div class="gallery-media">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M18 11h-2.58l2.51-2.51A1 1 0 0 0 16.5 7L12 11.5 7.5 7a1 1 0 0 0-1.42 1.42L8.59 11H6a3 3 0 0 0-3 3v1a4 4 0 0 0 4 4h10a4 4 0 0 0 4-4v-1a3 3 0 0 0-3-3z"/>
+                    </svg>
+                </div>
+                <div class="gallery-info">Best Catch</div>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="gallery-card" onclick="openLightbox('Wicket Celebration', 'wicket')">
+                <div class="gallery-media">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M6 3v18M12 3v18M18 3v18M3 6h18"/>
+                    </svg>
+                </div>
+                <div class="gallery-info">Wicket Celebration</div>
+            </div>
+
+            <!-- Card 9 -->
+            <div class="gallery-card" onclick="openLightbox('Player of the Match', 'player')">
+                <div class="gallery-media">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+                    </svg>
+                </div>
+                <div class="gallery-info">Player of the Match</div>
+            </div>
+
+            <!-- Card 10 -->
+            <div class="gallery-card" onclick="openLightbox('Semi Final Highlights', 'highlights')">
+                <div class="gallery-media">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M23 7l-7 5 7 5V7zM1 5h14v14H1V5z"/>
+                    </svg>
+                </div>
+                <div class="gallery-info">Semi Final Highlights</div>
+            </div>
+
+            <!-- Card 11 -->
+            <div class="gallery-card" onclick="openLightbox('Grand Final Highlights', 'final')">
+                <div class="gallery-media">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34c3.38-.45 6-3.34 6-6.83V5H4v2.83c0 3.49 2.62 6.38 6 6.83z"/>
+                    </svg>
+                </div>
+                <div class="gallery-info">Grand Final</div>
+            </div>
+
+            <!-- Card 12 -->
+            <div class="gallery-card" onclick="openLightbox('Trophy Celebration', 'final')">
+                <div class="gallery-media">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                </div>
+                <div class="gallery-info">Trophy Celebration</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Lightbox Overlay -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <div class="lightbox-content" onclick="event.stopPropagation()">
+            <button class="close-btn" onclick="closeLightbox()">&times;</button>
+            <div id="lightbox-graphic" class="lightbox-graphic">
+                <!-- SVG content injected dynamically -->
+            </div>
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 College Cricket Tournament
+    </footer>
+
+    <script>
+        const svgTemplates = {
+            ceremony: `<svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>`,
+            team: `<svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`,
+            toss: `<svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6m0 0v6m0-6h6m-6 0H6"/></svg>`,
+            action: `<svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8M12 17v4"/></svg>`,
+            fans: `<svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.5"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>`,
+            boundary: `<svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.5"><circle cx="12" cy="12" r="8"/><path d="M12 2v20M2 12h20"/></svg>`,
+            catch: `<svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.5"><path d="M18 11h-2.58l2.51-2.51A1 1 0 0 0 16.5 7L12 11.5 7.5 7a1 1 0 0 0-1.42 1.42L8.59 11H6a3 3 0 0 0-3 3v1a4 4 0 0 0 4 4h10a4 4 0 0 0 4-4v-1a3 3 0 0 0-3-3z"/></svg>`,
+            wicket: `<svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.5"><path d="M6 3v18M12 3v18M18 3v18M3 6h18"/></svg>`,
+            player: `<svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`,
+            highlights: `<svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.5"><path d="M23 7l-7 5 7 5V7zM1 5h14v14H1V5z"/></svg>`,
+            final: `<svg viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="1.5"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34c3.38-.45 6-3.34 6-6.83V5H4v2.83c0 3.49 2.62 6.38 6 6.83z"/></svg>`
+        };
+
+        function openLightbox(caption, type) {
+            const lightbox = document.getElementById('lightbox');
+            const graphicContainer = document.getElementById('lightbox-graphic');
+            const captionContainer = document.getElementById('lightbox-caption');
+
+            graphicContainer.innerHTML = svgTemplates[type] || svgTemplates.action;
+            captionContainer.innerText = caption;
+
+            lightbox.classList.add('active');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+        }
+    </script>
+</body>
+</html>

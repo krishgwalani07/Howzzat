@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏏 HOWZZAT 2026 | College Cricket Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏏 HOWZZAT 2026</h1>
+        <p>Official Tournament Portal</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="teams.html">Teams</a></li>
+            <li><a href="fixtures.html">Fixtures</a></li>
+            <li><a href="points.html">Points Table</a></li>
+            <li><a href="batsmen.html">Batsmen</a></li>
+            <li><a href="bowlers.html">Bowlers</a></li>
+            <li><a href="mvp.html">MVP</a></li>
+            <li><a href="fielders.html">Fielders</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="venue.html">Venue</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <!-- Live Match Ticker -->
+    <div class="live-ticker">
+        <div class="ticker-container">
+            <!-- Card 1 (Live) -->
+            <div class="ticker-card live">
+                <div class="ticker-header">
+                    <span class="ticker-title">Match 9 • Group A</span>
+                    <span class="badge badge-live">Live</span>
+                </div>
+                <div class="ticker-teams">
+                    <div class="ticker-team-row">
+                        <span>IT Chargers</span>
+                        <span class="score">142/4 (16.2)</span>
+                    </div>
+                    <div class="ticker-team-row">
+                        <span>Comp Gladiators</span>
+                        <span class="score">Yet to Bat</span>
+                    </div>
+                </div>
+                <div class="ticker-status">IT Chargers opt to bat. Rahul 56*(42).</div>
+            </div>
+            
+            <!-- Card 2 (Completed) -->
+            <div class="ticker-card">
+                <div class="ticker-header">
+                    <span class="ticker-title">Match 8 • Group B</span>
+                    <span class="badge badge-completed">Completed</span>
+                </div>
+                <div class="ticker-teams">
+                    <div class="ticker-team-row winner">
+                        <span>EXTC Warriors</span>
+                        <span class="score">126/6 (20.0)</span>
+                    </div>
+                    <div class="ticker-team-row">
+                        <span>Mech Titans</span>
+                        <span class="score">112/9 (20.0)</span>
+                    </div>
+                </div>
+                <div class="ticker-status">EXTC Warriors won by 14 runs.</div>
+            </div>
+            
+            <!-- Card 3 (Upcoming) -->
+            <div class="ticker-card">
+                <div class="ticker-header">
+                    <span class="ticker-title">Match 10 • Group B</span>
+                    <span class="badge badge-upcoming">Upcoming</span>
+                </div>
+                <div class="ticker-teams">
+                    <div class="ticker-team-row">
+                        <span>AI-DS Spartans</span>
+                        <span class="score">vs</span>
+                    </div>
+                    <div class="ticker-team-row">
+                        <span>ECS Strikers</span>
+                        <span class="score">1:00 PM</span>
+                    </div>
+                </div>
+                <div class="ticker-status">Today, College Ground.</div>
+            </div>
+        </div>
+    </div>
+
+    <section class="welcome">
+        <h2>Welcome to the Tournament</h2>
+        <p>
+            Follow every match, team and player throughout the tournament.
+            Check fixtures, standings, player rankings and tournament highlights.
+        </p>
+
+        <!-- Countdown Widget -->
+        <div class="countdown-container">
+            <div class="countdown-box">
+                <span class="countdown-val" id="days">00</span>
+                <span class="countdown-lbl">Days</span>
+            </div>
+            <div class="countdown-box">
+                <span class="countdown-val" id="hours">00</span>
+                <span class="countdown-lbl">Hours</span>
+            </div>
+            <div class="countdown-box">
+                <span class="countdown-val" id="minutes">00</span>
+                <span class="countdown-lbl">Mins</span>
+            </div>
+            <div class="countdown-box">
+                <span class="countdown-val" id="seconds">00</span>
+                <span class="countdown-lbl">Secs</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="dashboard">
+
+        <a href="teams.html" class="card">
+            <h2>👥</h2>
+            <h3>Participating Teams</h3>
+            <p>View all 16 teams</p>
+        </a>
+
+        <a href="fixtures.html" class="card">
+            <h2>📅</h2>
+            <h3>Fixtures</h3>
+            <p>Upcoming matches</p>
+        </a>
+
+        <a href="points.html" class="card">
+            <h2>🏆</h2>
+            <h3>Points Table</h3>
+            <p>Latest standings</p>
+        </a>
+
+        <a href="batsmen.html" class="card">
+            <h2>🏏</h2>
+            <h3>Top Batsmen</h3>
+            <p>Most Runs</p>
+        </a>
+
+        <a href="bowlers.html" class="card">
+            <h2>🎯</h2>
+            <h3>Top Bowlers</h3>
+            <p>Most Wickets</p>
+        </a>
+
+        <a href="mvp.html" class="card">
+            <h2>⭐</h2>
+            <h3>MVP Rankings</h3>
+            <p>Best Performers</p>
+        </a>
+
+        <a href="fielders.html" class="card">
+            <h2>🧤</h2>
+            <h3>Best Fielders</h3>
+            <p>Top Fielding Stats</p>
+        </a>
+
+        <a href="gallery.html" class="card">
+            <h2>📸</h2>
+            <h3>Gallery</h3>
+            <p>Tournament Moments</p>
+        </a>
+
+        <a href="venue.html" class="card">
+            <h2>📍</h2>
+            <h3>Venue</h3>
+            <p>Ground Information</p>
+        </a>
+
+    </section>
+
+    <footer>
+        © 2026 College Cricket Tournament
+    </footer>
+
+    <script>
+        // Countdown Timer Logic targeting tournament start (July 12, 2026 10:00 AM)
+        const countdownDate = new Date("July 12, 2026 10:00:00").getTime();
+
+        const timer = setInterval(function() {
+            const now = new Date().getTime();
+            const distance = countdownDate - now;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = days.toString().padStart(2, '0');
+            document.getElementById("hours").innerText = hours.toString().padStart(2, '0');
+            document.getElementById("minutes").innerText = minutes.toString().padStart(2, '0');
+            document.getElementById("seconds").innerText = seconds.toString().padStart(2, '0');
+
+            if (distance < 0) {
+                clearInterval(timer);
+                document.querySelector(".countdown-container").innerHTML = "<h3 style='color: var(--primary); font-family: var(--font-heading); font-size: 1.5rem; margin-top: 15px;'>🏆 The Tournament is Now Live!</h3>";
+            }
+        }, 1000);
+    </script>
+</body>
+</html>

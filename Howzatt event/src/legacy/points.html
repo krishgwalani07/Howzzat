@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏆 League Standings | HOWZZAT 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏆 Points Table</h1>
+        <p>College Cricket Tournament 2026</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="teams.html">Teams</a></li>
+            <li><a href="fixtures.html">Fixtures</a></li>
+            <li><a href="points.html" class="active">Points Table</a></li>
+            <li><a href="batsmen.html">Batsmen</a></li>
+            <li><a href="bowlers.html">Bowlers</a></li>
+            <li><a href="mvp.html">MVP</a></li>
+            <li><a href="fielders.html">Fielders</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="venue.html">Venue</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+    </nav>
+
+    <section>
+        <h2>League Standings</h2>
+
+        <!-- Search Bar -->
+        <div class="search-container">
+            <input type="text" id="teamSearch" class="search-input" placeholder="Search team by name..." onkeyup="searchTable()">
+        </div>
+
+        <div class="table-container">
+            <table id="pointsTable">
+                <thead>
+                    <tr>
+                        <th class="sortable" onclick="sortTable(0)">Rank</th>
+                        <th class="sortable" onclick="sortTable(1)">Team</th>
+                        <th class="sortable" onclick="sortTable(2)">Matches</th>
+                        <th class="sortable" onclick="sortTable(3)">Won</th>
+                        <th class="sortable" onclick="sortTable(4)">Lost</th>
+                        <th class="sortable" onclick="sortTable(5)">NRR</th>
+                        <th class="sortable" onclick="sortTable(6)">Points</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="gold">
+                        <td class="rank-cell">🥇 1</td>
+                        <td class="highlight-cell">Team 1</td>
+                        <td>5</td>
+                        <td>5</td>
+                        <td>0</td>
+                        <td>+2.15</td>
+                        <td class="highlight-cell">10</td>
+                    </tr>
+                    <tr class="silver">
+                        <td class="rank-cell">🥈 2</td>
+                        <td class="highlight-cell">Team 2</td>
+                        <td>5</td>
+                        <td>4</td>
+                        <td>1</td>
+                        <td>+1.62</td>
+                        <td class="highlight-cell">8</td>
+                    </tr>
+                    <tr class="bronze">
+                        <td class="rank-cell">🥉 3</td>
+                        <td class="highlight-cell">Team 3</td>
+                        <td>5</td>
+                        <td>4</td>
+                        <td>1</td>
+                        <td>+1.21</td>
+                        <td class="highlight-cell">8</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td class="highlight-cell">Team 4</td>
+                        <td>5</td>
+                        <td>3</td>
+                        <td>2</td>
+                        <td>+0.85</td>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td class="highlight-cell">Team 5</td>
+                        <td>5</td>
+                        <td>3</td>
+                        <td>2</td>
+                        <td>+0.42</td>
+                        <td>6</td>
+                    </tr>
+                    <tr>
+                        <td>6</td>
+                        <td class="highlight-cell">Team 6</td>
+                        <td>5</td>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>+0.11</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>7</td>
+                        <td class="highlight-cell">Team 7</td>
+                        <td>5</td>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>-0.20</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>8</td>
+                        <td class="highlight-cell">Team 8</td>
+                        <td>5</td>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>-0.55</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>9</td>
+                        <td class="highlight-cell">Team 9</td>
+                        <td>5</td>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>-0.81</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>10</td>
+                        <td class="highlight-cell">Team 10</td>
+                        <td>5</td>
+                        <td>2</td>
+                        <td>3</td>
+                        <td>-1.01</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>11</td>
+                        <td class="highlight-cell">Team 11</td>
+                        <td>5</td>
+                        <td>1</td>
+                        <td>4</td>
+                        <td>-1.25</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>12</td>
+                        <td class="highlight-cell">Team 12</td>
+                        <td>5</td>
+                        <td>1</td>
+                        <td>4</td>
+                        <td>-1.40</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>13</td>
+                        <td class="highlight-cell">Team 13</td>
+                        <td>5</td>
+                        <td>1</td>
+                        <td>4</td>
+                        <td>-1.72</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>14</td>
+                        <td class="highlight-cell">Team 14</td>
+                        <td>5</td>
+                        <td>1</td>
+                        <td>4</td>
+                        <td>-2.05</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>15</td>
+                        <td class="highlight-cell">Team 15</td>
+                        <td>5</td>
+                        <td>0</td>
+                        <td>5</td>
+                        <td>-2.61</td>
+                        <td>0</td>
+                    </tr>
+                    <tr>
+                        <td>16</td>
+                        <td class="highlight-cell">Team 16</td>
+                        <td>5</td>
+                        <td>0</td>
+                        <td>5</td>
+                        <td>-3.12</td>
+                        <td>0</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <footer>
+        © 2026 College Cricket Tournament
+    </footer>
+
+    <script>
+        // Search table filtering logic
+        function searchTable() {
+            const input = document.getElementById("teamSearch");
+            const filter = input.value.toUpperCase();
+            const table = document.getElementById("pointsTable");
+            const tr = table.getElementsByTagName("tr");
+
+            for (let i = 1; i < tr.length; i++) {
+                const td = tr[i].getElementsByTagName("td")[1]; // Team Column (index 1)
+                if (td) {
+                    const textValue = td.textContent || td.innerText;
+                    if (textValue.toUpperCase().indexOf(filter) > -1) {
+                        tr[i].style.display = "";
+                    } else {
+                        tr[i].style.display = "none";
+                    }
+                }
+            }
+        }
+
+        // Sorting columns logic
+        let sortDirection = {};
+        function sortTable(colIndex) {
+            const table = document.getElementById("pointsTable");
+            const tbody = table.querySelector("tbody");
+            const rows = Array.from(tbody.querySelectorAll("tr"));
+
+            // Toggle sorting order
+            const currentDir = sortDirection[colIndex] || 'desc';
+            const nextDir = currentDir === 'desc' ? 'asc' : 'desc';
+            sortDirection[colIndex] = nextDir;
+
+            // Sort logic
+            rows.sort((a, b) => {
+                let valA = a.cells[colIndex].textContent.trim();
+                let valB = b.cells[colIndex].textContent.trim();
+
+                // Clean emojis for comparison
+                valA = valA.replace(/🥇|🥈|🥉/g, '').trim();
+                valB = valB.replace(/🥇|🥈|🥉/g, '').trim();
+
+                // Check if numeric
+                const numA = parseFloat(valA);
+                const numB = parseFloat(valB);
+
+                if (!isNaN(numA) && !isNaN(numB)) {
+                    return nextDir === 'desc' ? numB - numA : numA - numB;
+                } else {
+                    return nextDir === 'desc' 
+                        ? valB.localeCompare(valA) 
+                        : valA.localeCompare(valB);
+                }
+            });
+
+            // Re-render
+            tbody.innerHTML = '';
+            rows.forEach(row => tbody.appendChild(row));
+        }
+    </script>
+</body>
+</html>
